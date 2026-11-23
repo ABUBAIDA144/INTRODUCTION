@@ -1,3 +1,4 @@
+//Track active taxi rides (passengers, distances (in km), and fares (in RWF). 
 let passengers = ['Tracy','Emma','Yasin']
 let distances = [23,12,5]
 let fares = [12000,7800,4500]

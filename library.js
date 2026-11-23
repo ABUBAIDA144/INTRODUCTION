@@ -1,3 +1,4 @@
+//The Library Penalty (Tracking borrowed books)
 let books = ['APEX','REVEALING','Co-Existence']
 let borrowers = ['Baider','Hassan','Alia']
 let fines =[3490,2300,5000]
